@@ -2,7 +2,17 @@
   "name": "crypto-wallet-rails",
   "packageManager": "yarn@4.19.0",
   "dependencies": {
-    "jquery": "^4.1.0",
+    "@hotwired/stimulus": "^3.2.2",
+    "@hotwired/turbo-rails": "^8.0.23",
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.9",
+    "jquery": "^3.7.1",
     "notify-js-legacy": "^0.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "scripts": {
+    "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds --public-path=/assets"
   }
 }

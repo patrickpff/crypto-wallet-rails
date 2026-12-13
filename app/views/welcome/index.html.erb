@@ -1,29 +1,13 @@
-<p>
-    <%= link_to "Português", root_path(locale: 'pt-BR') %>
-</p>
-<p>
-    <%= link_to "English", root_path(locale: 'en') %>
-</p>
-
-<h1>Welcome to <%= app_name %></h1>
-<p>Selected language is: <strong><%= t('actual_locale') %></strong></p>
-
-<p><%= I18n.t('hello') %><p>
-
-<%= render "menu" %>
-
-<p>
-    <strong>Today:</strong> <%= I18n.l(Date.today) %>
-</p>
-
-<p>
-    This application was developed as part of the course <em><%= @course %></em>.
-</p>
-
-<p>
-    Developed by <strong><%= @author %></strong>
-</p>
-
-<p>
-    Software Engineer
-</p>
+<div class="p-5 mb-4 bg-dark text-light rounded-3">
+  <div class="container-fluid py-2">
+    <h1 class="display-4">Welcome!</h1>
+    <p class="lead">
+      This is the Crypto Wallet Rails, a cryptocurrency wallet application developed with Ruby on Rails.
+    </p>
+    <hr class="my-4">
+    <p>
+      This application allows users to manage their cryptocurrency wallets, view transaction history, and perform various operations related to cryptocurrencies.
+    </p>
+    <%= render "menu" %>
+  </div>
+</div>

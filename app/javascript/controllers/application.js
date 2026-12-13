@@ -7,3 +7,6 @@ application.debug = false
 window.Stimulus   = application
 
 export { application }
+
+import "bootstrap/dist/css/bootstrap.min.css"
+import "bootstrap"
