@@ -1,12 +1,12 @@
 <div class="p-5 mb-4 bg-dark text-light rounded-3">
   <div class="container-fluid py-2">
-    <h1 class="display-4">Welcome!</h1>
+    <h1 class="display-4"><%= t("welcome.title") %></h1>
     <p class="lead">
-      This is the Crypto Wallet Rails, a cryptocurrency wallet application developed with Ruby on Rails.
+      <%= t("welcome.message") %>
     </p>
     <hr class="my-4">
     <p>
-      This application allows users to manage their cryptocurrency wallets, view transaction history, and perform various operations related to cryptocurrencies.
+      <%= t("welcome.submessage") %>
     </p>
     <%= render "menu" %>
   </div>

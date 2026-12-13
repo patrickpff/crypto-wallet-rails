@@ -1,6 +1,10 @@
 de:
   actual_locale: "Deutsch"
   hello: "Hallo Welt"
+  welcome:
+    title: "Willkommen"
+    message: "Willkommen in unserer Krypto-Wallet!"
+    submessage: "Diese Anwendung ermöglicht es Benutzern, ihre Krypto-Wallets zu verwalten, den Transaktionsverlauf anzuzeigen und verschiedene Operationen im Zusammenhang mit Kryptowährungen durchzuführen."
   links:
     edit: "Bearbeiten"
     show: "Anzeigen"

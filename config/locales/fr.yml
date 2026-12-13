@@ -1,6 +1,10 @@
 fr:
   actual_locale: "Français"
   hello: "Bonjour le monde"
+  welcome:
+    title: "Bienvenue"
+    message: "Bienvenue dans notre portefeuille de crypto-monnaies!"
+    submessage: "Cette application permet aux utilisateurs de gérer leurs portefeuilles de crypto-monnaies, de consulter l'historique des transactions et d'effectuer diverses opérations liées aux crypto-monnaies."
   links:
     edit: "Modifier"
     show: "Afficher"

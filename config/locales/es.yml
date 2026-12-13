@@ -1,6 +1,10 @@
 es:
   actual_locale: "Español"
   hello: "Hola mundo"
+  welcome:
+    title: "Bienvenido"
+    message: "¡Bienvenido a nuestra billetera de criptomonedas!"
+    submessage: "Esta aplicación permite a los usuarios gestionar sus billeteras de criptomonedas, ver el historial de transacciones y realizar diversas operaciones relacionadas con las criptomonedas."
   links:
     edit: "Editar"
     show: "Mostrar"

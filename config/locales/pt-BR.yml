@@ -1,6 +1,10 @@
 pt-BR:
   actual_locale: "Português (Brasil)"
   hello: "Olá mundo"
+  welcome:
+    title: "Bem-vindo"
+    message: "Bem-vindo à nossa carteira de criptomoedas!"
+    submessage: "Esta aplicação permite aos usuários gerenciar suas carteiras de criptomoedas, visualizar o histórico de transações e realizar várias operações relacionadas às criptomoedas."
   links:
     edit: "Editar"
     show: "Mostrar"
